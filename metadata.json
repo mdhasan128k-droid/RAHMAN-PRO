@@ -1,0 +1,6 @@
+{
+  "name": "RAHMAN VAI PRO V1",
+  "description": "RAHMAN VAI PRO V1 - High-precision AI lottery pattern analyzer, signal generator and VIP prediction engine for Wingo, K3, 5D, and TRX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

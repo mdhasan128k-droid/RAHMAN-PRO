@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@keyframes orb-pulse {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(1) translate(0px, 0px);
+  }
+  33% {
+    opacity: 0.35;
+    transform: scale(1.1) translate(15px, -20px);
+  }
+  66% {
+    opacity: 0.25;
+    transform: scale(0.9) translate(-10px, 15px);
+  }
+}
+
+.aurora-orb {
+  filter: blur(80px);
+  animation: 10s ease-in-out infinite orb-pulse;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
